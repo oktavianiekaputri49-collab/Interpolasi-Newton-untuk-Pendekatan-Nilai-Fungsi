@@ -1,0 +1,46 @@
+📊 Pendekatan Nilai Fungsi dengan Interpolasi Newton
+Deskripsi
+Project ini mengimplementasikan metode Interpolasi Newton Divided Difference untuk melakukan pendekatan nilai fungsi pada titik tertentu berdasarkan data numerik yang tersedia.
+Metode ini digunakan untuk membentuk polinom interpolasi secara bertahap melalui tabel divided difference hingga diperoleh estimasi nilai fungsi pada titik yang dicari.
+
+Data
+
+| x | f(x) |
+|---|---|
+| 0.6 | -0.17694460 |
+| 0.7 | 0.01375227 |
+| 0.8 | 0.22363362 |
+| 1.0 | 0.65809197 |
+
+Target:
+f(0.9)
+
+Hasil pendekatan:
+f(0.9) = 0.441985
+
+Metode
+- Interpolasi Newton Divided Difference
+- Polinom Interpolasi Newton
+- Pendekatan nilai fungsi numerik
+- Microsoft Excel
+
+Hasil
+Metode berhasil menghasilkan pendekatan nilai fungsi secara numerik dengan hasil yang mendekati nilai sebenarnya berdasarkan data yang tersedia.
+
+Tujuan
+- Memahami konsep interpolasi numerik
+- Mempelajari Newton Divided Difference
+- Mengimplementasikan metode numerik menggunakan Excel
+- Melatih analisis pendekatan fungsi
+
+Insight
+Interpolasi Newton mempermudah proses pendekatan nilai fungsi karena polinom dapat dibangun secara bertahap dan fleksibel ketika data baru ditambahkan.
+
+Tools
+- Microsoft Excel
+- Metode Numerik
+
+Penutup
+Project ini merupakan latihan implementasi metode numerik untuk memahami proses interpolasi dan pendekatan nilai fungsi secara sistematis.
+
+#MetodeNumerik #InterpolasiNewton #Excel #NumericalMethod
